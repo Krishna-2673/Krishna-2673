@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I’m Krishna Rana 👋
 
-<!--
-**Krishna-2673/Krishna-2673** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Data Analyst** transitioning into **Data Science**, driven by a passion for turning complex data into predictive, actionable solutions. With a strong foundation in **Python, SQL, Snowflake, Power BI, and Machine Learning**, alongside an advanced grasp of statistics, I bridge the gap between historical data insights and forward-looking AI.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Current Focus & Learning
+* 🌱 **Expanding my expertise in:** Advanced Machine Learning, Deep Learning, Natural Language Processing (NLP), Computer Vision, Generative AI, and Agentic AI.
+* 🔭 **Working towards:** Transitioning into a full-time **Data Scientist** role.
+
+### 🛠️ Tech Stack & Core Skills
+* **Languages & Databases:** Python, SQL, Snowflake
+* **Data Analysis & BI:** Exploratory Data Analysis (EDA), Power BI, Statistical Modeling
+
+### 📫 Let's Connect
+* **Email:** [krishnarana2673@gmail.com](mailto:krishnarana2673@gmail.com)
+* **LinkedIn:** [linkedin.com/in/krishna-rana-759a74333](https://www.linkedin.com/in/krishna-rana-759a74333/)
