@@ -14,4 +14,4 @@ I am a **Data Analyst** transitioning into **Data Science**, driven by a passion
 
 ### 📫 Let's Connect
 * **Email:** [krishnarana2673@gmail.com](mailto:krishnarana2673@gmail.com)
-* **LinkedIn:** [linkedin.com/in/krishna-rana-759a74333](https://www.linkedin.com/in/krishna-rana-759a74333/)
+* **LinkedIn:** [linkedin.com/in/krishna-rana-data-analyst/](https://www.linkedin.com/in/krishna-rana-data-analyst/)
